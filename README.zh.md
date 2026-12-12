@@ -135,4 +135,4 @@ node web_demo/check_demo.cjs       # 浏览器里的 LP 必须和 Python 一致
 - [highs-js](https://github.com/lovasoa/highs-js)（MIT）在浏览器里运行 HiGHS，用于 demo。
 - [statsmodels ExponentialSmoothing](https://www.statsmodels.org/stable/generated/statsmodels.tsa.holtwinters.ExponentialSmoothing.html)、[PuLP](https://coin-or.github.io/pulp/)、[HiGHS](https://highs.dev/)。
 
-借助 AI 编程工具完成。
+罗浩绮的独立项目。我确定问题，核对数据和结果，并决定结论；代码实现借助了 AI 工具。

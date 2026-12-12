@@ -135,4 +135,4 @@ The [live demo](https://hql7-luo.github.io/demos/replenishment/) is the static s
 - [highs-js](https://github.com/lovasoa/highs-js) (MIT) runs HiGHS in the browser for the demo.
 - [statsmodels ExponentialSmoothing](https://www.statsmodels.org/stable/generated/statsmodels.tsa.holtwinters.ExponentialSmoothing.html), [PuLP](https://coin-or.github.io/pulp/), [HiGHS](https://highs.dev/).
 
-Built with help from AI coding tools.
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.
